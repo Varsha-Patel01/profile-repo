@@ -1,30 +1,76 @@
-# 💫 About Me:
-🎓 Computer Science Student (AI & Data Science)<br>💡 Passionate about solving real-world problems with technology<br>🌱 Currently learning Frontend Development, Python & AI📚 Always learning something new, one project at a time<br>🧩 Enjoy turning ideas into practical solutions<br>🤝 Open to collaboration, hackathons, and exciting opportunities<br>🎯 Goal: To become a skilled Software Engineer and AI Developer<br>⚡ Code • Learn • Build • Repeat
 
+<div align="center">
 
-## 🌐 Socials:
+# 👋 Hi, I'm Varsha Patel!
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Varsha10_patel/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/varsha2005_vp)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/varshaa_patel) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)][![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/varshaa_patel) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:varsha2005.vp@gmail.com) 
+### 🎓 AI & Data Science Student | 💻 Python Developer | 🤖 AI/ML Enthusiast
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=plastic&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Varsha-Patel01&theme=rose_pine&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Varsha-Patel01&theme=rose_pine&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Varsha-Patel01&theme=rose_pine&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+💡 Passionate about solving real-world problems with technology.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Varsha-Patel01&theme=merko&no-frame=false&no-bg=true&margin-w=4)
+🌱 Currently learning Frontend Development, Python & AI.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+📚 Always learning something new, one project at a time.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Varsha-Patel01&limit=5&theme=dark&combine_all_yearly_contributions=true)
+🧩 Enjoy turning ideas into practical solutions.
+
+🤝 Open to collaborations, hackathons, and exciting opportunities.
+
+🎯 Goal: To become a skilled Software Engineer and AI Developer.
+
+⚡ **Code • Learn • Build • Repeat**
 
 ---
-[![](https://komarev.com/ghpvc/?username=Varsha-Patel01&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Varsha10_patel/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/varsha2005_vp)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/varshaa_patel)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white)](https://pinterest.com/varshaa_patel)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:varsha2005.vp@gmail.com)
+
+---
+
+## 🚀 My Skills
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,java,azure,git,github,vscode&theme=light" alt="My Tech Stack" />
+
+### 📊 Data Science & Machine Learning
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+
+---
+
+## 📊 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=Varsha-Patel01&theme=rose_pine&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+
+<img src="https://streak-stats.demolab.com/?user=Varsha-Patel01&theme=rose_pine&hide_border=true" alt="GitHub Streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varsha-Patel01&theme=rose_pine&hide_border=true&layout=compact&langs_count=8" alt="Top Languages" />
+
+---
+
+
+## ✍️ Random Dev Quote
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Developer Quote" />
+
+---
+
+
+
+### 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=Varsha-Patel01&style=for-the-badge&color=blue" alt="Profile Visitors" />
+
+<br>
+
+⭐ **Thanks for visiting my profile!**
+
+</div>

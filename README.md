@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Computer Science Student (AI & Data Science)<br>💡 Passionate about solving real-world problems with technology<br>🌱 Currently learning Frontend Development, Python & AI<br>💻 Love building responsive and user-friendly web applications<br>🚀 Exploring Open Source and modern development tools<br>📚 Always learning something new, one project at a time<br>🧩 Enjoy turning ideas into practical solutions<br>🤝 Open to collaboration, hackathons, and exciting opportunities<br>🎯 Goal: To become a skilled Software Engineer and AI Developer<br>⚡ Code • Learn • Build • Repeat
+🎓 Computer Science Student (AI & Data Science)<br>💡 Passionate about solving real-world problems with technology<br>🌱 Currently learning Frontend Development, Python & AI📚 Always learning something new, one project at a time<br>🧩 Enjoy turning ideas into practical solutions<br>🤝 Open to collaboration, hackathons, and exciting opportunities<br>🎯 Goal: To become a skilled Software Engineer and AI Developer<br>⚡ Code • Learn • Build • Repeat
 
 
 ## 🌐 Socials:
